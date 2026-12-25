@@ -6,6 +6,16 @@
 
 Decision Engine is a public beta for anyone facing a difficult choice. Rather than making the decision for you, it helps you break the decision into manageable pieces and uses mathematical scoring to compare the available options against your priorities.
 
+## See it in action
+
+The comparison below uses the built-in fictional job-offer example. Scores reflect the priorities and ratings entered; an option that fails a non-negotiable requirement is blocked.
+
+![Decision Engine weighted comparison results, showing conditional leaders and a blocked option](screenshots/decision-engine-comparison.jpg)
+
+The starting screen explains how decisions are stored locally and asks what choice you are facing.
+
+![Decision Engine starting screen with the privacy notice and decision input](screenshots/decision-engine-intake.jpg)
+
 ## How it works
 
 1. Describe the decision you need to make and what is making you hesitate.
