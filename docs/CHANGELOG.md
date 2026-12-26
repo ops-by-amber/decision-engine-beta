@@ -2,6 +2,13 @@
 
 This page records notable changes to the hosted beta and public project page. It is not a source-code release history.
 
+## December 26, 2026 — Saved-decision reliability
+
+- Protect saved decisions from stale edits in another browser tab; warn when saving stops so users can export changes before reloading.
+- Limit imported JSON files to 2 MiB and bound their complexity. Existing stored records are not subject to the new import limits.
+- Verified the merged update with automated tests, lint, a production build and isolated Chromium multi-tab tests. Deployed to the existing public beta.
+- The mathematical scoring, guided workflow and optional analytics settings are unchanged.
+
 ## December 25, 2026 — Public project page
 
 - Improve the GitHub project page, screenshots, links, and explanation of the scoring model.
