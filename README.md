@@ -59,6 +59,7 @@ GitHub requires an account to post an issue; the live tool does not. **Issues ar
 ## Privacy and limitations
 
 - Decision content is saved in your browser rather than uploaded to a decision database. Browser storage is not encrypted or backed up by the app. Clearing site data may remove saved decisions; exported records may contain sensitive information.
+- Edit decisions in one browser tab at a time. The beta now detects changed stored data and prevents stale tabs from overwriting it; if you see a saving warning, export your changes before reloading. Browsers without Web Locks cannot guarantee atomic writes across tabs. JSON imports are limited to 2 MiB and bounded decision complexity.
 - Optional usage analytics are off by default. With opt-in consent, analytics record visits and predefined interaction events, not the content of decisions. The analytics provider processes network and browser information for usage statistics. The app works with analytics off.
 - This is a beta decision-support tool, not professional medical, legal, financial, mental-health, or emergency advice. Results reflect your inputs and assumptions, not a probability of success or a guaranteed outcome.
 
