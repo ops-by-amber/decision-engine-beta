@@ -1,49 +1,71 @@
 # Decision Engine
 
-**A free, browser-based decision-making tool that helps you compare your options a little more objectively.**
+**Make difficult choices clearer.**
+
+A free, browser-based decision-making tool that helps you compare your options using transparent mathematical scoring, your priorities, and what you know (or don't know).
 
 [**Try Decision Engine — free, no account required**](https://decision-engine-574z.onrender.com/)
 
-Decision Engine is a public beta for anyone facing a difficult choice. Rather than making the decision for you, it helps you break the decision into manageable pieces and uses mathematical scoring to compare the available options against your priorities.
+[Give feedback](https://github.com/ops-by-amber/decision-engine-beta/issues/new?template=feedback.md) · [Report a bug](https://github.com/ops-by-amber/decision-engine-beta/issues/new?template=bug_report.md) · [Roadmap](docs/ROADMAP.md) · [What's new](docs/CHANGELOG.md)
+
+**Status:** Public beta · Browser-local decision storage · No AI-generated recommendations
 
 ## See it in action
 
-The comparison below uses the built-in fictional job-offer example. Scores reflect the priorities and ratings entered; an option that fails a non-negotiable requirement is blocked.
+![Decision Engine results for a fictional job decision: conditional leader, weighted fit scores, and a blocked option](screenshots/decision-engine-comparison.jpg)
 
-![Decision Engine weighted comparison results, showing conditional leaders and a blocked option](screenshots/decision-engine-comparison.jpg)
-
-The starting screen explains how decisions are stored locally and asks what choice you are facing.
-
-![Decision Engine starting screen with the privacy notice and decision input](screenshots/decision-engine-intake.jpg)
+*Actual beta screenshot using the built-in fictional job-offer example. A choice that fails a non-negotiable requirement is blocked, regardless of its score.*
 
 ## How it works
 
-1. Describe the decision you need to make and what is making you hesitate.
-2. List the options you are considering, the facts you know, and the variables you don't know.
-3. Identify what matters to you and any non-negotiable requirements.
-4. Compare options using transparent, weighted scoring. Explore uncertainty rather than assuming every input is known.
+1. **Describe your decision.** State the question and, if helpful, what is making you hesitate.
+2. **Organize your options.** Record your possible choices and outcomes, known facts, unknown variables, and non-negotiable requirements.
+3. **Set your priorities.** Choose what matters to you and rate how well each option fits.
+4. **Compare the results.** See weighted fit scores, unresolved requirements, and the effect of incomplete information.
 
-More advanced tools are available when you want to go deeper. Results are a starting point for your own judgment, not a prediction or guarantee of the best outcome.
+The guided workflow keeps things simple. More advanced comparison and review tools are available when you need them.
+
+<details>
+<summary>See the starting screen</summary>
+
+![Decision Engine starting screen with a privacy notice, decision question and hesitation prompt](screenshots/decision-engine-intake.jpg)
+
+</details>
+
+## What makes it different?
+
+- **Math, not guesswork.** A weighted decision matrix compares options against your own priorities. You can see how the inputs affect the result.
+- **Uncertainty is explicit.** Unknown ratings remain unknown; a recommendation is withheld when any unblocked option still has incomplete scoring.
+- **Requirements come first.** A failed hard requirement blocks a choice. An unverified requirement can make a leading choice conditional.
+- **Hesitation has a place, not a hidden weight.** What makes you hesitate helps you reflect but does not automatically raise or lower the score. You can explicitly choose emotional wellbeing as a priority.
+- **Local-first by design.** The decision calculation and saved decision content stay in your browser. No account is needed to use the tool.
+
+A mathematical score still depends on your judgments. The app doesn't verify your facts, invent missing information, predict outcomes, or make decisions for you.
+
+[Read how the scoring works, with a worked example →](docs/SCORING.md)
 
 ## Help improve the beta
 
-I'm still developing Decision Engine and would genuinely appreciate honest feedback, including things that are confusing, unnecessarily complicated, or just don't make sense.
+I'm building Decision Engine because I want a tool that actually helps people work through difficult choices without making the process more complicated than it needs to be.
 
-- [Share feedback or suggest an improvement](https://github.com/ops-by-amber/decision-engine-beta/issues/new?template=feedback.md)
+If you try it, I would genuinely appreciate honest feedback: Was anything confusing? Did the results make sense? What would make it more useful?
+
+- [Share feedback or suggest a feature](https://github.com/ops-by-amber/decision-engine-beta/issues/new?template=feedback.md)
 - [Report a bug](https://github.com/ops-by-amber/decision-engine-beta/issues/new?template=bug_report.md)
 - [Browse existing issues](https://github.com/ops-by-amber/decision-engine-beta/issues)
 
-Feedback helps most when you explain what you were trying to do and what happened. Please use fictional or anonymized examples: GitHub issues are public.
+GitHub requires an account to post an issue; the live tool does not. **Issues are public.** Use fictional or anonymized examples and never include identifying, confidential, or sensitive decision details.
 
 ## Privacy and limitations
 
-- The live tool is free to use and does not require an account.
-- Your decision content is stored locally in your browser, not uploaded to a decision database. Optional usage analytics do not include the contents of your decisions.
-- Browser storage is not encrypted or backed up by the app. Clearing site data may remove your saved decisions; exported records may contain sensitive information.
-- Decision Engine is a decision-support tool, not professional medical, legal, financial, mental-health, or emergency advice. You remain responsible for your choices.
+- Decision content is saved in your browser rather than uploaded to a decision database. Browser storage is not encrypted or backed up by the app. Clearing site data may remove saved decisions; exported records may contain sensitive information.
+- Optional usage analytics are off by default. With opt-in consent, analytics record visits and predefined interaction events, not the content of decisions. The analytics provider processes network and browser information for usage statistics. The app works with analytics off.
+- This is a beta decision-support tool, not professional medical, legal, financial, mental-health, or emergency advice. Results reflect your inputs and assumptions, not a probability of success or a guaranteed outcome.
 
-## About this repository
+## Project and community
 
-This public repository is the project home and feedback hub for the live beta. Application source code and the development repository are not published here.
+This public repository is the project home and feedback hub. The live beta is free to use, but its application source code and private development repository are not published here.
 
-[Visit the live application](https://decision-engine-574z.onrender.com/)
+[Contribution guidelines](.github/CONTRIBUTING.md) · [Code of conduct](.github/CODE_OF_CONDUCT.md) · [Security policy](.github/SECURITY.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](docs/CHANGELOG.md)
+
+[**Open Decision Engine**](https://decision-engine-574z.onrender.com/)

@@ -6,7 +6,9 @@ labels: ""
 assignees: ""
 ---
 
-**What were you trying to decide? (Optional — please use a fictional or anonymized example.)**
+<!-- Issues are public. Never include personal, confidential, or sensitive details. Use fictional examples if needed. -->
+
+**What were you trying to accomplish?** (Optional; no personal details needed.)
 
 **What worked well?**
 
@@ -16,4 +18,4 @@ assignees: ""
 
 **Would you use Decision Engine again? Why or why not?**
 
-Please don't include personal, confidential, or sensitive information. This issue will be public.
+- [ ] I checked for existing issues and removed identifying or confidential information.

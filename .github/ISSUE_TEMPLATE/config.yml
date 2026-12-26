@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or privacy concern
+    url: https://github.com/ops-by-amber/decision-engine-beta/blob/main/.github/SECURITY.md
+    about: Read the private reporting instructions before sharing anything sensitive.
+  - name: Try the live beta
+    url: https://decision-engine-574z.onrender.com/
+    about: Open Decision Engine — free, no account needed.

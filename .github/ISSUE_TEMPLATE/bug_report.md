@@ -1,16 +1,18 @@
 ---
 name: Bug report
-about: Report an error or unexpected behaviour in Decision Engine
+about: Report an error, calculation problem, or unexpected behaviour
 title: "[Bug] "
-labels: ""
+labels: "bug"
 assignees: ""
 ---
+
+<!-- Issues are public. Use fictional examples only. Do not include personal decision records, private information, credentials, or sensitive screenshots. For suspected security or privacy vulnerabilities, read the security policy instead. -->
 
 **What were you trying to do?**
 
 **What happened instead?**
 
-**Steps to reproduce**
+**Steps to reproduce with a fictional example**
 1.
 2.
 3.
@@ -19,6 +21,6 @@ assignees: ""
 
 **Browser and device (optional)**
 
-**Screenshot (optional)**
+**Screenshot (optional — redact any sensitive information)**
 
-Please remove names, personal information, and sensitive decision details before sharing. This issue will be public.
+- [ ] I checked for existing issues and removed identifying or confidential information.
