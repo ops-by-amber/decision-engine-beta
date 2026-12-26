@@ -66,6 +66,6 @@ GitHub requires an account to post an issue; the live tool does not. **Issues ar
 
 This public repository is the project home and feedback hub. The live beta is free to use, but its application source code and private development repository are not published here.
 
-[Contribution guidelines](.github/CONTRIBUTING.md) · [Code of conduct](.github/CODE_OF_CONDUCT.md) · [Security policy](.github/SECURITY.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](docs/CHANGELOG.md)
+[Contribution guidelines](.github/CONTRIBUTING.md) · [Code of conduct](.github/CODE_OF_CONDUCT.md) · [Security policy](.github/SECURITY.md) · [Accessibility](.github/ACCESSIBILITY.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](docs/CHANGELOG.md)
 
 [**Open Decision Engine**](https://decision-engine-574z.onrender.com/)

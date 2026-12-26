@@ -5,7 +5,7 @@ This page records notable changes to the hosted beta and public project page. It
 ## December 25, 2026 — Public project page
 
 - Improve the GitHub project page, screenshots, links, and explanation of the scoring model.
-- Add a public roadmap, community conduct and contribution guidelines, security-reporting instructions, and clearer feedback templates.
+- Add a public roadmap, community conduct and contribution guidelines, security-reporting instructions, an accessibility statement, and clearer feedback templates.
 
 ## December 24, 2026 — Public beta (0.8)
 
